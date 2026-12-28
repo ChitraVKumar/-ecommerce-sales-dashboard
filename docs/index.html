@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Superstore sales dashboard</title>
+<meta name="description" content="Interactive dashboard of 9,994 Superstore order lines from 2014 to 2017: sales, profit, discounts, states and products, with a discount cap calculator.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="name">Superstore sales dashboard, 2014 to 2017</p>
+    <h1 id="finding">Discounts above 20% lose money</h1>
+    <p id="finding-detail"></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <form id="filters" aria-label="Filters">
+    <label>Year <select id="f-year" data-key="year"></select></label>
+    <label>Region <select id="f-region" data-key="region"></select></label>
+    <label>Category <select id="f-category" data-key="category"></select></label>
+    <label>Customer type <select id="f-segment" data-key="segment"></select></label>
+    <div id="chips"></div>
+    <button type="reset" id="reset">Clear filters</button>
+  </form>
+
+  <section id="tiles" aria-label="Key figures" aria-live="polite"></section>
+  <p id="empty" hidden>No orders match these filters. Clear one to see results.</p>
+
+  <div id="charts">
+    <section class="card wide">
+      <h2>Sales and profit by month</h2>
+      <p class="legend"><span><i class="line sales"></i>Sales</span><span><i class="line profit"></i>Profit</span></p>
+      <div id="trend" class="plot"></div>
+      <details><summary>Show as table</summary><div class="scroll" id="trend-table"></div></details>
+    </section>
+
+    <section class="card">
+      <h2>Profit by discount given</h2>
+      <p class="sub">Blue is profit, red is loss</p>
+      <div id="discounts" class="bars"></div>
+      <details><summary>Show as table</summary><div class="scroll" id="discounts-table"></div></details>
+    </section>
+
+    <section class="card half">
+      <h2>Profit margin by state</h2>
+      <p class="sub">Select a state to filter the page. Dashed states have no orders here.</p>
+      <div id="map"></div>
+      <div id="map-key" class="legend"></div>
+      <details><summary>Show as table</summary><div class="scroll" id="map-table"></div></details>
+    </section>
+
+    <section class="card half">
+      <h2>Profit by product group</h2>
+      <p class="sub">Select a group to filter the page</p>
+      <div id="products" class="bars"></div>
+      <details><summary>Show as table</summary><div class="scroll" id="products-table"></div></details>
+    </section>
+
+    <section class="card full" id="whatif">
+      <div>
+        <h2>What if discounts were capped?</h2>
+        <p class="sub">Reprices every larger discount at the cap, for the orders selected above.</p>
+        <label for="cap">Highest discount allowed <output id="cap-out" for="cap"></output></label>
+        <input type="range" id="cap" min="0" max="80" step="5" value="20">
+        <label for="lost">Affected sales lost to the higher price <output id="lost-out" for="lost"></output></label>
+        <input type="range" id="lost" min="0" max="100" step="5" value="50">
+      </div>
+      <div aria-live="polite">
+        <p id="whatif-result"></p>
+        <div id="whatif-bars" class="bars"></div>
+        <p class="sub" id="whatif-note"></p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="wrap">
+  <p>Data: the Sample Superstore dataset, which describes a fictional US retailer. Built with Python, pandas and plain JavaScript by
+  <a href="https://github.com/ChitraVKumar">Chitra Varadarajan Kumar</a>.</p>
+</footer>
+<div id="tip" role="status" hidden></div>
+<script src="data.js"></script>
+<script src="calc.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
