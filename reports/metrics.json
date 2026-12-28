@@ -1,0 +1,875 @@
+{
+  "lines": 9994,
+  "orders": 5009,
+  "customers": 793,
+  "products": 1894,
+  "first_order": "2014-01-03",
+  "last_order": "2017-12-30",
+  "sales": 2297200.8603,
+  "profit": 286397.0217,
+  "margin": 0.12467217240315605,
+  "loss_line_share": 0.18721232739643787,
+  "discount_given": 566734.1797,
+  "margin_without_discount": 0.2950501922280281,
+  "largest_price_spread": {
+    "list_price": 6.644726331921137e-16,
+    "unit_cost": 5.047615479086867e-16
+  },
+  "above_cap": {
+    "lines": 1393,
+    "sales": 362770.1498,
+    "profit": -135376.056,
+    "loss_line_share": 0.9676956209619526
+  },
+  "up_to_cap": {
+    "lines": 8601,
+    "sales": 1934430.7105,
+    "profit": 421773.0777,
+    "loss_line_share": 0.06080688292059063
+  },
+  "losing_states": [
+    "Texas",
+    "Ohio",
+    "Pennsylvania",
+    "Illinois",
+    "North Carolina",
+    "Colorado",
+    "Tennessee",
+    "Arizona",
+    "Florida",
+    "Oregon"
+  ],
+  "states_always_discounted": [
+    "Arizona",
+    "Colorado",
+    "Florida",
+    "Illinois",
+    "North Carolina",
+    "Ohio",
+    "Oregon",
+    "Pennsylvania",
+    "Tennessee",
+    "Texas",
+    "Wyoming"
+  ],
+  "losing_states_total": {
+    "sales": 705684.2108,
+    "profit": -98246.7407
+  },
+  "cap_no_sales_lost": {
+    "lines": 1393,
+    "recorded_profit": -135376.056,
+    "repriced_profit": 83814.93820000003,
+    "total_profit": 505588.01590000006
+  },
+  "cap_half_lost": {
+    "lines": 1393,
+    "recorded_profit": -135376.056,
+    "repriced_profit": 83814.93820000003,
+    "total_profit": 463680.5468
+  },
+  "cap_all_lost": {
+    "lines": 1393,
+    "recorded_profit": -135376.056,
+    "repriced_profit": 83814.93820000003,
+    "total_profit": 421773.0777
+  },
+  "q4_sales_share": 0.38223804212110934,
+  "by_year": {
+    "2014": {
+      "lines": 1993,
+      "orders": 969,
+      "sales": 484247.4981,
+      "profit": 49543.9741,
+      "loss_lines": 377,
+      "average_discount": 0.1583,
+      "margin": 0.1023
+    },
+    "2015": {
+      "lines": 2102,
+      "orders": 1038,
+      "sales": 470532.509,
+      "profit": 61618.6037,
+      "loss_lines": 397,
+      "average_discount": 0.1556,
+      "margin": 0.131
+    },
+    "2016": {
+      "lines": 2587,
+      "orders": 1315,
+      "sales": 609205.598,
+      "profit": 81795.1743,
+      "loss_lines": 477,
+      "average_discount": 0.1547,
+      "margin": 0.1343
+    },
+    "2017": {
+      "lines": 3312,
+      "orders": 1687,
+      "sales": 733215.2552,
+      "profit": 93439.2696,
+      "loss_lines": 620,
+      "average_discount": 0.1565,
+      "margin": 0.1274
+    }
+  },
+  "by_discount": {
+    "No discount": {
+      "lines": 4798,
+      "orders": 2644,
+      "sales": 1087908.47,
+      "profit": 320987.6032,
+      "loss_lines": 0,
+      "average_discount": 0.0,
+      "margin": 0.2951
+    },
+    "10-15%": {
+      "lines": 146,
+      "orders": 140,
+      "sales": 81927.8725,
+      "profit": 10448.1685,
+      "loss_lines": 21,
+      "average_discount": 0.1178,
+      "margin": 0.1275
+    },
+    "20%": {
+      "lines": 3657,
+      "orders": 2407,
+      "sales": 764594.368,
+      "profit": 90337.306,
+      "loss_lines": 502,
+      "average_discount": 0.2,
+      "margin": 0.1182
+    },
+    "30-32%": {
+      "lines": 254,
+      "orders": 234,
+      "sales": 117720.1138,
+      "profit": -12760.4151,
+      "loss_lines": 235,
+      "average_discount": 0.3021,
+      "margin": -0.1084
+    },
+    "40-45%": {
+      "lines": 217,
+      "orders": 195,
+      "sales": 121902.758,
+      "profit": -25550.1615,
+      "loss_lines": 191,
+      "average_discount": 0.4025,
+      "margin": -0.2096
+    },
+    "50%": {
+      "lines": 66,
+      "orders": 64,
+      "sales": 58918.54,
+      "profit": -20506.4281,
+      "loss_lines": 66,
+      "average_discount": 0.5,
+      "margin": -0.348
+    },
+    "60-80%": {
+      "lines": 856,
+      "orders": 685,
+      "sales": 64228.738,
+      "profit": -76559.0513,
+      "loss_lines": 856,
+      "average_discount": 0.7189,
+      "margin": -1.192
+    }
+  },
+  "by_category": {
+    "Furniture": {
+      "lines": 2121,
+      "orders": 1764,
+      "sales": 741999.7953,
+      "profit": 18451.2728,
+      "loss_lines": 714,
+      "average_discount": 0.1739,
+      "margin": 0.0249
+    },
+    "Office Supplies": {
+      "lines": 6026,
+      "orders": 3742,
+      "sales": 719047.032,
+      "profit": 122490.8008,
+      "loss_lines": 886,
+      "average_discount": 0.1573,
+      "margin": 0.1704
+    },
+    "Technology": {
+      "lines": 1847,
+      "orders": 1544,
+      "sales": 836154.033,
+      "profit": 145454.9481,
+      "loss_lines": 271,
+      "average_discount": 0.1323,
+      "margin": 0.174
+    }
+  },
+  "by_sub_category": {
+    "Accessories": {
+      "lines": 775,
+      "orders": 718,
+      "sales": 167380.318,
+      "profit": 41936.6357,
+      "loss_lines": 91,
+      "average_discount": 0.0785,
+      "margin": 0.2505
+    },
+    "Appliances": {
+      "lines": 466,
+      "orders": 451,
+      "sales": 107532.161,
+      "profit": 18138.0054,
+      "loss_lines": 67,
+      "average_discount": 0.1665,
+      "margin": 0.1687
+    },
+    "Art": {
+      "lines": 796,
+      "orders": 731,
+      "sales": 27118.792,
+      "profit": 6527.787,
+      "loss_lines": 0,
+      "average_discount": 0.0749,
+      "margin": 0.2407
+    },
+    "Binders": {
+      "lines": 1523,
+      "orders": 1316,
+      "sales": 203412.733,
+      "profit": 30221.7633,
+      "loss_lines": 613,
+      "average_discount": 0.3723,
+      "margin": 0.1486
+    },
+    "Bookcases": {
+      "lines": 228,
+      "orders": 224,
+      "sales": 114879.9963,
+      "profit": -3472.556,
+      "loss_lines": 109,
+      "average_discount": 0.2111,
+      "margin": -0.0302
+    },
+    "Chairs": {
+      "lines": 617,
+      "orders": 576,
+      "sales": 328449.103,
+      "profit": 26590.1663,
+      "loss_lines": 235,
+      "average_discount": 0.1702,
+      "margin": 0.081
+    },
+    "Copiers": {
+      "lines": 68,
+      "orders": 68,
+      "sales": 149528.03,
+      "profit": 55617.8249,
+      "loss_lines": 0,
+      "average_discount": 0.1618,
+      "margin": 0.372
+    },
+    "Envelopes": {
+      "lines": 254,
+      "orders": 249,
+      "sales": 16476.402,
+      "profit": 6964.1767,
+      "loss_lines": 0,
+      "average_discount": 0.0803,
+      "margin": 0.4227
+    },
+    "Fasteners": {
+      "lines": 217,
+      "orders": 215,
+      "sales": 3024.28,
+      "profit": 949.5182,
+      "loss_lines": 12,
+      "average_discount": 0.082,
+      "margin": 0.314
+    },
+    "Furnishings": {
+      "lines": 957,
+      "orders": 877,
+      "sales": 91705.164,
+      "profit": 13059.1436,
+      "loss_lines": 167,
+      "average_discount": 0.1383,
+      "margin": 0.1424
+    },
+    "Labels": {
+      "lines": 364,
+      "orders": 346,
+      "sales": 12486.312,
+      "profit": 5546.254,
+      "loss_lines": 0,
+      "average_discount": 0.0687,
+      "margin": 0.4442
+    },
+    "Machines": {
+      "lines": 115,
+      "orders": 112,
+      "sales": 189238.631,
+      "profit": 3384.7569,
+      "loss_lines": 44,
+      "average_discount": 0.3061,
+      "margin": 0.0179
+    },
+    "Paper": {
+      "lines": 1370,
+      "orders": 1191,
+      "sales": 78479.206,
+      "profit": 34053.5693,
+      "loss_lines": 0,
+      "average_discount": 0.0749,
+      "margin": 0.4339
+    },
+    "Phones": {
+      "lines": 889,
+      "orders": 814,
+      "sales": 330007.054,
+      "profit": 44515.7306,
+      "loss_lines": 136,
+      "average_discount": 0.1546,
+      "margin": 0.1349
+    },
+    "Storage": {
+      "lines": 846,
+      "orders": 777,
+      "sales": 223843.608,
+      "profit": 21278.8264,
+      "loss_lines": 161,
+      "average_discount": 0.0747,
+      "margin": 0.0951
+    },
+    "Supplies": {
+      "lines": 190,
+      "orders": 187,
+      "sales": 46673.538,
+      "profit": -1189.0995,
+      "loss_lines": 33,
+      "average_discount": 0.0768,
+      "margin": -0.0255
+    },
+    "Tables": {
+      "lines": 319,
+      "orders": 307,
+      "sales": 206965.532,
+      "profit": -17725.4811,
+      "loss_lines": 203,
+      "average_discount": 0.2613,
+      "margin": -0.0856
+    }
+  },
+  "by_region": {
+    "Central": {
+      "lines": 2323,
+      "orders": 1175,
+      "sales": 501239.8908,
+      "profit": 39706.3625,
+      "loss_lines": 741,
+      "average_discount": 0.2404,
+      "margin": 0.0792
+    },
+    "East": {
+      "lines": 2848,
+      "orders": 1401,
+      "sales": 678781.24,
+      "profit": 91522.78,
+      "loss_lines": 553,
+      "average_discount": 0.1454,
+      "margin": 0.1348
+    },
+    "South": {
+      "lines": 1620,
+      "orders": 822,
+      "sales": 391721.905,
+      "profit": 46749.4303,
+      "loss_lines": 259,
+      "average_discount": 0.1473,
+      "margin": 0.1193
+    },
+    "West": {
+      "lines": 3203,
+      "orders": 1611,
+      "sales": 725457.8245,
+      "profit": 108418.4489,
+      "loss_lines": 318,
+      "average_discount": 0.1093,
+      "margin": 0.1494
+    }
+  },
+  "by_segment": {
+    "Consumer": {
+      "lines": 5191,
+      "orders": 2586,
+      "sales": 1161401.345,
+      "profit": 134119.2092,
+      "loss_lines": 1003,
+      "average_discount": 0.1581,
+      "margin": 0.1155
+    },
+    "Corporate": {
+      "lines": 3020,
+      "orders": 1514,
+      "sales": 706146.3668,
+      "profit": 91979.134,
+      "loss_lines": 556,
+      "average_discount": 0.1582,
+      "margin": 0.1303
+    },
+    "Home Office": {
+      "lines": 1783,
+      "orders": 909,
+      "sales": 429653.1485,
+      "profit": 60298.6785,
+      "loss_lines": 312,
+      "average_discount": 0.1471,
+      "margin": 0.1403
+    }
+  },
+  "by_state": {
+    "Alabama": {
+      "lines": 61,
+      "orders": 34,
+      "sales": 19510.64,
+      "profit": 5786.8253,
+      "loss_lines": 0,
+      "average_discount": 0.0,
+      "margin": 0.2966
+    },
+    "Arizona": {
+      "lines": 224,
+      "orders": 108,
+      "sales": 35282.001,
+      "profit": -3427.9246,
+      "loss_lines": 85,
+      "average_discount": 0.3036,
+      "margin": -0.0972
+    },
+    "Arkansas": {
+      "lines": 60,
+      "orders": 27,
+      "sales": 11678.13,
+      "profit": 4008.6871,
+      "loss_lines": 0,
+      "average_discount": 0.0,
+      "margin": 0.3433
+    },
+    "California": {
+      "lines": 2001,
+      "orders": 1021,
+      "sales": 457687.6315,
+      "profit": 76381.3871,
+      "loss_lines": 105,
+      "average_discount": 0.0728,
+      "margin": 0.1669
+    },
+    "Colorado": {
+      "lines": 182,
+      "orders": 79,
+      "sales": 32108.118,
+      "profit": -6527.8579,
+      "loss_lines": 66,
+      "average_discount": 0.3165,
+      "margin": -0.2033
+    },
+    "Connecticut": {
+      "lines": 82,
+      "orders": 45,
+      "sales": 13384.357,
+      "profit": 3511.4918,
+      "loss_lines": 2,
+      "average_discount": 0.0073,
+      "margin": 0.2624
+    },
+    "Delaware": {
+      "lines": 96,
+      "orders": 44,
+      "sales": 27451.069,
+      "profit": 9977.3748,
+      "loss_lines": 2,
+      "average_discount": 0.0062,
+      "margin": 0.3635
+    },
+    "District of Columbia": {
+      "lines": 10,
+      "orders": 4,
+      "sales": 2865.02,
+      "profit": 1059.5893,
+      "loss_lines": 0,
+      "average_discount": 0.0,
+      "margin": 0.3698
+    },
+    "Florida": {
+      "lines": 383,
+      "orders": 200,
+      "sales": 89473.708,
+      "profit": -3399.3017,
+      "loss_lines": 126,
+      "average_discount": 0.2993,
+      "margin": -0.038
+    },
+    "Georgia": {
+      "lines": 184,
+      "orders": 91,
+      "sales": 49095.84,
+      "profit": 16250.0433,
+      "loss_lines": 0,
+      "average_discount": 0.0,
+      "margin": 0.331
+    },
+    "Idaho": {
+      "lines": 21,
+      "orders": 11,
+      "sales": 4382.486,
+      "profit": 826.7231,
+      "loss_lines": 0,
+      "average_discount": 0.0857,
+      "margin": 0.1886
+    },
+    "Illinois": {
+      "lines": 492,
+      "orders": 276,
+      "sales": 80166.101,
+      "profit": -12607.887,
+      "loss_lines": 255,
+      "average_discount": 0.39,
+      "margin": -0.1573
+    },
+    "Indiana": {
+      "lines": 149,
+      "orders": 73,
+      "sales": 53555.36,
+      "profit": 18382.9363,
+      "loss_lines": 0,
+      "average_discount": 0.0,
+      "margin": 0.3433
+    },
+    "Iowa": {
+      "lines": 30,
+      "orders": 17,
+      "sales": 4579.76,
+      "profit": 1183.8119,
+      "loss_lines": 0,
+      "average_discount": 0.0,
+      "margin": 0.2585
+    },
+    "Kansas": {
+      "lines": 24,
+      "orders": 14,
+      "sales": 2914.31,
+      "profit": 836.4435,
+      "loss_lines": 0,
+      "average_discount": 0.0,
+      "margin": 0.287
+    },
+    "Kentucky": {
+      "lines": 139,
+      "orders": 61,
+      "sales": 36591.75,
+      "profit": 11199.6966,
+      "loss_lines": 0,
+      "average_discount": 0.0,
+      "margin": 0.3061
+    },
+    "Louisiana": {
+      "lines": 42,
+      "orders": 21,
+      "sales": 9217.03,
+      "profit": 2196.1023,
+      "loss_lines": 0,
+      "average_discount": 0.0,
+      "margin": 0.2383
+    },
+    "Maine": {
+      "lines": 8,
+      "orders": 3,
+      "sales": 1270.53,
+      "profit": 454.4862,
+      "loss_lines": 0,
+      "average_discount": 0.0,
+      "margin": 0.3577
+    },
+    "Maryland": {
+      "lines": 105,
+      "orders": 46,
+      "sales": 23705.523,
+      "profit": 7031.1788,
+      "loss_lines": 2,
+      "average_discount": 0.0057,
+      "margin": 0.2966
+    },
+    "Massachusetts": {
+      "lines": 135,
+      "orders": 62,
+      "sales": 28634.434,
+      "profit": 6785.5016,
+      "loss_lines": 5,
+      "average_discount": 0.0156,
+      "margin": 0.237
+    },
+    "Michigan": {
+      "lines": 255,
+      "orders": 117,
+      "sales": 76269.614,
+      "profit": 24463.1876,
+      "loss_lines": 0,
+      "average_discount": 0.0071,
+      "margin": 0.3207
+    },
+    "Minnesota": {
+      "lines": 89,
+      "orders": 44,
+      "sales": 29863.15,
+      "profit": 10823.1874,
+      "loss_lines": 0,
+      "average_discount": 0.0,
+      "margin": 0.3624
+    },
+    "Mississippi": {
+      "lines": 53,
+      "orders": 26,
+      "sales": 10771.34,
+      "profit": 3172.9762,
+      "loss_lines": 0,
+      "average_discount": 0.0,
+      "margin": 0.2946
+    },
+    "Missouri": {
+      "lines": 66,
+      "orders": 30,
+      "sales": 22205.15,
+      "profit": 6436.2105,
+      "loss_lines": 0,
+      "average_discount": 0.0,
+      "margin": 0.2899
+    },
+    "Montana": {
+      "lines": 15,
+      "orders": 8,
+      "sales": 5589.352,
+      "profit": 1833.3285,
+      "loss_lines": 0,
+      "average_discount": 0.0667,
+      "margin": 0.328
+    },
+    "Nebraska": {
+      "lines": 38,
+      "orders": 23,
+      "sales": 7464.93,
+      "profit": 2037.0942,
+      "loss_lines": 0,
+      "average_discount": 0.0,
+      "margin": 0.2729
+    },
+    "Nevada": {
+      "lines": 39,
+      "orders": 23,
+      "sales": 16729.102,
+      "profit": 3316.7659,
+      "loss_lines": 1,
+      "average_discount": 0.0615,
+      "margin": 0.1983
+    },
+    "New Hampshire": {
+      "lines": 27,
+      "orders": 17,
+      "sales": 7292.524,
+      "profit": 1706.5028,
+      "loss_lines": 1,
+      "average_discount": 0.0111,
+      "margin": 0.234
+    },
+    "New Jersey": {
+      "lines": 130,
+      "orders": 61,
+      "sales": 35764.312,
+      "profit": 9772.9138,
+      "loss_lines": 2,
+      "average_discount": 0.0046,
+      "margin": 0.2733
+    },
+    "New Mexico": {
+      "lines": 37,
+      "orders": 22,
+      "sales": 4783.522,
+      "profit": 1157.1161,
+      "loss_lines": 1,
+      "average_discount": 0.0595,
+      "margin": 0.2419
+    },
+    "New York": {
+      "lines": 1128,
+      "orders": 562,
+      "sales": 310876.271,
+      "profit": 74038.5486,
+      "loss_lines": 47,
+      "average_discount": 0.0553,
+      "margin": 0.2382
+    },
+    "North Carolina": {
+      "lines": 249,
+      "orders": 136,
+      "sales": 55603.164,
+      "profit": -7490.9122,
+      "loss_lines": 68,
+      "average_discount": 0.2835,
+      "margin": -0.1347
+    },
+    "North Dakota": {
+      "lines": 7,
+      "orders": 2,
+      "sales": 919.91,
+      "profit": 230.1497,
+      "loss_lines": 0,
+      "average_discount": 0.0,
+      "margin": 0.2502
+    },
+    "Ohio": {
+      "lines": 469,
+      "orders": 236,
+      "sales": 78258.136,
+      "profit": -16971.3766,
+      "loss_lines": 209,
+      "average_discount": 0.3249,
+      "margin": -0.2169
+    },
+    "Oklahoma": {
+      "lines": 66,
+      "orders": 34,
+      "sales": 19683.39,
+      "profit": 4853.956,
+      "loss_lines": 0,
+      "average_discount": 0.0,
+      "margin": 0.2466
+    },
+    "Oregon": {
+      "lines": 124,
+      "orders": 56,
+      "sales": 17431.15,
+      "profit": -1190.4705,
+      "loss_lines": 43,
+      "average_discount": 0.2887,
+      "margin": -0.0683
+    },
+    "Pennsylvania": {
+      "lines": 587,
+      "orders": 288,
+      "sales": 116511.914,
+      "profit": -15559.9603,
+      "loss_lines": 278,
+      "average_discount": 0.3286,
+      "margin": -0.1335
+    },
+    "Rhode Island": {
+      "lines": 56,
+      "orders": 25,
+      "sales": 22627.956,
+      "profit": 7285.6293,
+      "loss_lines": 4,
+      "average_discount": 0.0214,
+      "margin": 0.322
+    },
+    "South Carolina": {
+      "lines": 42,
+      "orders": 20,
+      "sales": 8481.71,
+      "profit": 1769.0566,
+      "loss_lines": 0,
+      "average_discount": 0.0,
+      "margin": 0.2086
+    },
+    "South Dakota": {
+      "lines": 12,
+      "orders": 5,
+      "sales": 1315.56,
+      "profit": 394.8283,
+      "loss_lines": 0,
+      "average_discount": 0.0,
+      "margin": 0.3001
+    },
+    "Tennessee": {
+      "lines": 183,
+      "orders": 91,
+      "sales": 30661.873,
+      "profit": -5341.6936,
+      "loss_lines": 65,
+      "average_discount": 0.2913,
+      "margin": -0.1742
+    },
+    "Texas": {
+      "lines": 985,
+      "orders": 487,
+      "sales": 170188.0458,
+      "profit": -25729.3563,
+      "loss_lines": 486,
+      "average_discount": 0.3702,
+      "margin": -0.1512
+    },
+    "Utah": {
+      "lines": 53,
+      "orders": 26,
+      "sales": 11220.056,
+      "profit": 2546.5335,
+      "loss_lines": 0,
+      "average_discount": 0.0604,
+      "margin": 0.227
+    },
+    "Vermont": {
+      "lines": 11,
+      "orders": 6,
+      "sales": 8929.37,
+      "profit": 2244.9783,
+      "loss_lines": 0,
+      "average_discount": 0.0,
+      "margin": 0.2514
+    },
+    "Virginia": {
+      "lines": 224,
+      "orders": 115,
+      "sales": 70636.72,
+      "profit": 18597.9504,
+      "loss_lines": 0,
+      "average_discount": 0.0,
+      "margin": 0.2633
+    },
+    "Washington": {
+      "lines": 506,
+      "orders": 256,
+      "sales": 138641.27,
+      "profit": 33402.6517,
+      "loss_lines": 17,
+      "average_discount": 0.064,
+      "margin": 0.2409
+    },
+    "West Virginia": {
+      "lines": 4,
+      "orders": 2,
+      "sales": 1209.824,
+      "profit": 185.9216,
+      "loss_lines": 1,
+      "average_discount": 0.075,
+      "margin": 0.1537
+    },
+    "Wisconsin": {
+      "lines": 110,
+      "orders": 53,
+      "sales": 32114.61,
+      "profit": 8401.8004,
+      "loss_lines": 0,
+      "average_discount": 0.0,
+      "margin": 0.2616
+    },
+    "Wyoming": {
+      "lines": 1,
+      "orders": 1,
+      "sales": 1603.136,
+      "profit": 100.196,
+      "loss_lines": 0,
+      "average_discount": 0.2,
+      "margin": 0.0625
+    }
+  }
+}
