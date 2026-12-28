@@ -5,7 +5,8 @@ An analysis of 9,994 order lines from a US retailer, January 2014 to December 20
 ## Summary
 
 The store grew its yearly sales by 51% in four years, but keeps only 12.5 cents of profit per
-dollar sold. I traced the gap to deep discounts and built a dashboard to explore it.
+dollar sold. I traced the gap to deep discounts and built a
+[live dashboard](https://chitravkumar.github.io/-ecommerce-sales-dashboard/) to explore it.
 
 - **Discounts above 20% lost $135,376.** The rest of the business earned $421,773.
 - **The losses are concentrated.** Ten states lose money, and they are the ones where discounts of 20% or more are given on every order line.
