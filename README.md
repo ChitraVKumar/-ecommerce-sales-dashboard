@@ -5,9 +5,9 @@
 This project traces four years of orders to one cause, deep discounts, and turns the analysis into
 an interactive web dashboard with a calculator for testing a discount limit.
 
-**[Read the full report](REPORT.md)** · [See the dashboard code](docs) · [See the analysis code](src/sales_analysis.py)
+**[Open the live dashboard](https://chitravkumar.github.io/-ecommerce-sales-dashboard/)** · **[Read the full report](REPORT.md)** · [See the dashboard code](docs) · [See the analysis code](src/sales_analysis.py)
 
-![The dashboard: key figures, monthly trend, profit by discount, state map, product groups and discount calculator](visualizations/dashboard.png)
+[![The dashboard: key figures, monthly trend, profit by discount, state map, product groups and discount calculator](visualizations/dashboard.png)](https://chitravkumar.github.io/-ecommerce-sales-dashboard/)
 
 ## Key results
 
@@ -29,7 +29,7 @@ It is written in plain HTML, CSS and JavaScript, with no libraries and no server
 
 ## Run it
 
-**Dashboard:** download the repository and open `docs/index.html` in a browser.
+**Dashboard:** open the [live version](https://chitravkumar.github.io/-ecommerce-sales-dashboard/), or download the repository and open `docs/index.html`.
 
 **Analysis:** you need Python 3.11 or newer. The data is included.
 
